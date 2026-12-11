@@ -1,0 +1,89 @@
+# ==============================================================================
+# 1. PYTHON & RUNTIME ENVIRONMENT
+# ==============================================================================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Pixi and Conda virtual environments
+# (Pixi automatically creates a `.gitignore` inside `.pixi/` containing '*', 
+# but adding it here serves as a safe fallback and prevents IDE indexing)
+.pixi/
+.conda/
+conda-bld/
+venv/
+.venv/
+
+# Note: DO NOT ignore 'pixi.lock' or 'pixi.toml'. They must be tracked.
+
+
+# ==============================================================================
+# 2. TESTING, LINTING, & STATIC ANALYSIS CACHES
+# ==============================================================================
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+
+# ==============================================================================
+# 3. JUPYTER NOTEBOOKS
+# ==============================================================================
+# nbstripout cleans notebook outputs, but temporary autosave files should still be ignored
+.ipynb_checkpoints/
+
+
+# ==============================================================================
+# 4. MLFLOW EXPERIMENT TRACKING
+# ==============================================================================
+# MLflow defaults to logging runs, parameters, and metadata locally in these directories
+mlruns/
+mlruns.db
+mlartifacts/
+mlflow-artifacts/
+mlflow.db
+runs/
+
+# ==============================================================================
+# 5. LOCAL ENVIRONMENT VARIABLES
+# ==============================================================================
+# Standard files containing sensitive credentials or local paths
+.env
+.env.local
+*.env
+
+# ==============================================================================
+# 6. IDE CONFIGURATIONS
+# ==============================================================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# ==============================================================================
+# 7. OS METADATA
+# ==============================================================================
+.DS_Store
+Thumbs.db
+
+# ==============================================================================
+# 8. DATA VERSION CONTROL - DVC
+# ==============================================================================
+# Included just in case, to ensure credentials are not accidentally leaked
+.dvc/config.local
+
+# ==============================================================================
+# 9. .gitkeep - Keep for folder structure
+# ==============================================================================
+!.gitkeep
+
+# ==============================================================================
+# 10. Presentations
+# ==============================================================================
+*.pptx
+test.py
+file_check.py
